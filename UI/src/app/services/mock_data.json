@@ -1,0 +1,103 @@
+[
+{
+    "addresses": [
+        {
+            "addressLineOne": "12 Mega Walt Street",
+            "addressLineTwo": "",
+            "addressType": "HOME ADDRESS",
+            "cityName": "Kansas City",
+            "countryName": "",
+            "postalCode": "64105",
+            "stateOrProvinceName": "MO"
+        }
+    ],
+    "associateIndicator": 0,
+    "dob": "1980-12-12",
+    "emails": [
+        {
+            "emailText": "visal.pathiyil@hrblock.com"
+        }
+    ],
+    "firstName": "John",
+    "lastName": "Doe",
+    "phones": [
+        {
+            "phoneNumber": "3454364576",
+            "phoneType": "CELLULAR PHONE",
+            "preferred": true
+        }
+    ],
+    "serviceTransactions": [
+        {
+            "approvalStatus": "",
+            "ciamid": 8467779,
+            "consent7216Ind": false,
+            "eFileStatus": [
+            ],
+            "efileStatusCd": -1,
+            "efileStatusTsCst": null,
+            "filingStatusCd": "Single",
+            "fulfillmentInd": false,
+            "masterStatusId": 0,
+            "masterStatusText": "",
+            "officeId": 0,
+            "paidNetAmt": 0,
+            "paymentStatus": "",
+            "pomPurchasedInd": false,
+            "primaryTaxpayerUcid": 552299731,
+            "returnApprovalTypeCd": "DEF",
+            "returnChannelTypeCd": "DIYO",
+            "returnIntakeTypeCd": "TXO",
+            "returnStatusCd": "",
+            "returnStatusTsCst": null,
+            "secondaryTaxpayerUcid": 0,
+            "serviceTransactionId": "617C19C0-8FCE-413B-BEEF-21F01D52BDC8",
+            "serviceTransactionSubtype": "TP1040",
+            "serviceTransactionType": "Taxprep",
+            "taxproEmployeeId": 0,
+            "taxSoftwareCd": "TXO",
+            "taxYear": 2022,
+            "tisPurchasedInd": false,
+            "ubid": 0,
+            "wfasPurchasedInd": false
+        },
+        {
+            "approvalStatus": "",
+            "ciamid": 0,
+            "consent7216Ind": false,
+            "eFileStatus": [
+            ],
+            "efileStatusCd": -1,
+            "efileStatusTsCst": null,
+            "filingStatusCd": "Single",
+            "fulfillmentInd": false,
+            "masterStatusId": 0,
+            "masterStatusText": "",
+            "officeId": 0,
+            "paidNetAmt": 0,
+            "paymentStatus": "",
+            "pomPurchasedInd": false,
+            "primaryTaxpayerUcid": 552299731,
+            "returnApprovalTypeCd": "DEF",
+            "returnChannelTypeCd": "DIYO",
+            "returnIntakeTypeCd": "TXO",
+            "returnStatusCd": "",
+            "returnStatusTsCst": null,
+            "secondaryTaxpayerUcid": 0,
+            "serviceTransactionId": "3F934B30-04FC-47DB-9EBF-0D2D54A31EF8",
+            "serviceTransactionSubtype": "TP1040",
+            "serviceTransactionType": "TaxPrep",
+            "taxproEmployeeId": 0,
+            "taxSoftwareCd": "TXO",
+            "taxYear": 2022,
+            "tisPurchasedInd": false,
+            "ubid": 0,
+            "wfasPurchasedInd": false
+        }
+    ],
+    "socialSecurityNumber": "534-32-2346",
+    "spouseUcid": 552564860,
+    "taxTenure": "RC2",
+    "ucid": 553829147
+}
+]

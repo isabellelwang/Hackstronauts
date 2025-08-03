@@ -1,0 +1,105 @@
+<br>
+
+<hrb-text style-type="cta">Accounts To Merge: </hrb-text>
+<div style="display: flex;">
+<hrb-layout layout="1col" style="flex: 1;">
+    <hrb-text style-type="cta">
+        Personally Indentifiable Information
+    </hrb-text>
+    <hrb-card theme="medium-light-yellow">
+        <hrb-text style-type="body-copy">
+            <ul>
+                <hrb-data-list theme="No Theme">
+                    <hrb-data-item label = "Name:" data = "{{searchedUser.firstName}} {{searchedUser.lastName}}" style="padding-left: 20%"></hrb-data-item>
+                    <hrb-data-item label = "SSN:" data = " {{searchedUser.ssn}}"></hrb-data-item>
+                    <hrb-data-item label = "Date of Birth: " data = " {{searchedUser.dob}}"></hrb-data-item>
+                    <hrb-data-item label = "UCID:" data = " {{searchedUser.ucid}}"></hrb-data-item>
+                </hrb-data-list>
+            </ul>
+        </hrb-text>
+    </hrb-card>
+    <hrb-text style-type="cta">
+        <b>Transactions</b>
+    </hrb-text>
+    <hrb-card theme="medium-light-yellow">
+        <hrb-text style-type="body-copy">
+            
+            <hrb-data-list *ngFor="let transactions of searchedUser.transactions" theme="No Theme">
+                <hrb-data-item [label]="transactions.taxYear" [data]="transactions.approvalStatus"> </hrb-data-item>
+            </hrb-data-list>
+        </hrb-text>
+    </hrb-card>
+    <hrb-text style-type="cta">
+        <b>Additional Data</b>
+    </hrb-text>
+    <hrb-card theme="medium-light-yellow">
+        <hrb-text style-type="body-copy">
+        
+        <hrb-data-list theme="No Theme">
+            <hrb-data-item label = "Phone:" data="{{searchedUser.phone}}"></hrb-data-item>
+            <hrb-data-item label = "Email:" data="{{searchedUser.email}}"></hrb-data-item>
+            <hrb-data-item label = "Spouse UCID:" data="{{searchedUser.spouseUcid}}"></hrb-data-item>
+        </hrb-data-list>
+    </hrb-text>
+    </hrb-card>
+</hrb-layout>
+
+<div layout="1col" style="flex: 1;" theme="medium-light-yellow" *ngIf="dontShowMergeUcid; else otherContent">
+    Choose a UcId from the list to start the merge process
+</div>
+<ng-template #otherContent>
+<hrb-layout layout="1col" style="flex: 1;">
+    <br> &nbsp; <br>
+    <hrb-card theme="medium-light-yellow">
+        <hrb-text style-type="body-copy">
+            <ul>
+                <hrb-data-list theme="No Theme">
+                    <hrb-data-item label = "Name:" data = "{{searchedUser2?.firstName}} {{searchedUser.lastName}}"></hrb-data-item>
+                    <hrb-data-item label = "SSN:" data = " {{searchedUser2?.ssn}}"></hrb-data-item>
+                    <hrb-data-item label = "Date of Birth: " data = " {{searchedUser2?.dob}}"></hrb-data-item>
+                    <hrb-data-item label = "UCID:" data = " {{searchedUser2?.ucid}}"></hrb-data-item>
+                </hrb-data-list>
+            </ul>
+        </hrb-text>
+    </hrb-card>
+    <br> &nbsp; <br>
+            <hrb-card theme="medium-light-yellow">
+            <hrb-text style-type="body-copy">
+            <hrb-data-list *ngFor="let transactions of searchedUser2?.transactions" theme="No Theme">
+                <hrb-data-item [label]="transactions.taxYear" [data]="transactions.approvalStatus"> </hrb-data-item>
+            </hrb-data-list>
+            </hrb-text>
+            </hrb-card>
+    <br> &nbsp; <br>
+            <hrb-card theme="medium-light-yellow">
+                <hrb-text style-type="body-copy">
+            <hrb-data-list theme="No Theme">
+                <hrb-data-item label = "Phone:" data="{{searchedUser2?.phone}}"></hrb-data-item>
+                <hrb-data-item label = "Email:" data="{{searchedUser2?.email}}"></hrb-data-item>
+                <hrb-data-item label = "Spouse UCID:" data="{{searchedUser2?.spouseUcid}}"></hrb-data-item>
+            </hrb-data-list>
+                </hrb-text>
+            </hrb-card>
+        </hrb-layout>
+    </ng-template>
+</div>
+
+<hrb-layout layout="col2">
+    <hrb-button data-micromodal-trigger="account-2-into-account-1">
+        Merge Account
+    </hrb-button>
+
+    <!-- <hrb-button data-micromodal-trigger="account-1-into-account-2">
+        Account 2
+    </hrb-button> -->
+</hrb-layout>
+
+<!-- TODO: FIX BUTTON 2 SHOWING BOTH MODAL -->
+<hrb-modal modal-id="account-2-into-account-1" modal-title="Just to be sure..." variant="header-little-title">
+    <hrb-text>You are wanting to merge Account 2's Transaction History with UCID: {{searchedUser2?.ucid}}
+        <b><u>INTO</u></b> Account 1 with UCID: {{searchedUser.ucid}}</hrb-text>
+    <hrb-layout layout="col2">
+        <hrb-button (click) = "onClickRetainAccount1(searchedUser2?.ucid)">CONFIRM MERGE</hrb-button>
+        <hrb-button>CANCEL MERGE</hrb-button>
+    </hrb-layout>
+</hrb-modal>

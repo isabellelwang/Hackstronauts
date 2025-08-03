@@ -1,0 +1,22 @@
+<br>
+<hrb-text style-type="cta">Similar Accounts Found:</hrb-text>
+<div class="similar-account-list-div">
+    <hrb-layout *ngFor="let user of users" layout="4col">
+        <hrb-card theme="medium-light-yellow">
+          <hrb-card-content>
+            <hrb-text>{{user.firstName}} {{user.lastName}}</hrb-text>
+          </hrb-card-content>
+        </hrb-card>
+        <hrb-card theme="medium-light-yellow">
+          <hrb-card-content>
+            <hrb-text>DOB: {{user.dob}}</hrb-text>
+          </hrb-card-content>
+        </hrb-card>
+        <hrb-card theme="medium-light-yellow">
+          <hrb-card-content>
+            <hrb-text>SSN: {{user.socialSecurityNumber}}</hrb-text>
+          </hrb-card-content>
+        </hrb-card>
+        <hrb-button size="medium" (click)="onButtonClick(user.ucid)">{{user.ucid}}</hrb-button>
+      </hrb-layout>
+</div>

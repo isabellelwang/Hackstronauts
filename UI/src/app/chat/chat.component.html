@@ -1,0 +1,18 @@
+
+<div class="chat-container" *ngIf="showChat">
+     <div class="chat-messages" >
+        <div *ngFor="let message of messages" class="chat-message" [ngClass]="{'user': message.sender === 'user', 'bot': message.sender === 'bot'}">
+          {{ message.text }}
+        </div>
+      </div>
+      <form (ngSubmit)="sendMessage()" class="chat-input">
+        <input [(ngModel)]="newMessage" name="message" placeholder="Type a message..." required />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+    <div *ngIf="!showChat">
+        <hrb-button theme="primary" (click)="showChatWindow()">
+          {{ showChat ? 'Close Chat' : 'Open Chat' }}
+        </hrb-button>
+    </div>
+    

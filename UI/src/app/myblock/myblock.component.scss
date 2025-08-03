@@ -1,0 +1,180 @@
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 125px;
+  background-color: #ffffff;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-item {
+  display: flex;
+  justify-content: center;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.nav-text{
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.nav-text-bottom{
+  display: flex;
+  align-items: bottom; 
+  flex-direction: column; 
+  justify-content: flex-end;
+}
+
+.nav-item.active {
+  background-color: #e0ffe0;
+}
+
+.nav-item .icon {
+  margin-right: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background-color: #f2f2f3;
+  box-sizing: border-box;
+}
+
+.greeting {
+  background-color: #f2f2f3;
+}
+
+.tax-summary {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 0 0 32px 32px;
+}
+
+.small-title {
+  margin-top: 30px; 
+  font-size: 20px; 
+  font: 'Segoe UI'; 
+}
+
+.tax-greeting {
+  background-color: #218b36;
+  padding: 20px ;
+  border-radius: 32px 32px 0 0;
+  color: #ffffff;
+  font-size: 24px;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.status-item {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  gap: 5px; 
+  text-align: left; 
+}
+
+.status-item.done {
+  background-color: #98ba98;
+  text-align: left; 
+}
+
+.continue-btn {
+  background-color: #4caf50;
+  color: rgb(201, 199, 199);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.referral {
+  width: 500px;
+  background-color: #f9f9f9;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.get-started-btn {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nav-bottom {
+  margin-top: auto;
+}
+
+.send-a-friend-container {
+   display: flex;
+   align-items: center;
+   gap: 8px; /* space between icon and text */
+}
+  
+.icon-img {
+  background-color: #8cef8c;
+  width: 32px; /* adjust size as needed */
+  height: 32px;
+}
+
+.card {
+  background-color: #f2f2f3;
+  height: 100%;
+  padding: 20px;
+}
+
+.return-status {
+  font-size: 1.0rem; 
+  font-family: 'Segoe UI';
+  font-weight: bold; 
+  margin-top: 20px; 
+}
+
+.refund-container {
+  flex-direction: row;
+  gap: 16px; 
+  display: flex;
+  margin-bottom: 20px; 
+  margin-top: 10px;
+}
+
+.missouri-refund {
+  flex: 1;
+}
+
+.federal-refund {
+  flex: 1;
+}
+
+.federal {
+  font-size: 1.1rem; 
+  font-family: "Segoe UI";
+  color: #302f2fd3;
+  font-weight: 500; 
+} 
+
+.missouri {
+  font-size: 1.1rem; 
+  font-family: "Segoe UI";
+  color: #302f2fd3;
+  font-weight: 500;
+}

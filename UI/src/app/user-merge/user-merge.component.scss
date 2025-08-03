@@ -1,0 +1,17 @@
+:host::ng-deep hrb-data-item {
+  padding-left: 0px; // Removes padding on the left
+  padding-right: 0px; // Removes padding on the right
+}
+
+:host::ng-deep hrb-data-list {
+    padding-left: 50px; // Removes padding on the left
+    padding-right: 100px; // Removes padding on the right
+  }
+
+:host::ng-deep  hrb-layout {
+    margin: 10px 15px 20px 25px; // top, right, bottom, left margins
+  }
+
+:host::ng-deep  hrb-layout {
+    margin: 20px; // Adjust the value as needed
+  }

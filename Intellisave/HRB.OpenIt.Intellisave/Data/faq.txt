@@ -1,0 +1,30 @@
+﻿What are common tax deductions for individuals in the U.S.?::Common deductions include student loan interest, mortgage interest, state and local taxes (SALT), charitable donations, medical expenses (if above 7.5% of AGI), and retirement contributions.
+
+How can I reduce my taxable income?::You can reduce taxable income by contributing to tax-advantaged accounts like a Traditional IRA, 401(k), HSA, or through deductions like student loan interest or educator expenses.
+
+What is the standard deduction for 2024?::For 2024, the standard deduction is $14,600 for single filers, $29,200 for married filing jointly, and $21,900 for heads of household.
+
+Are contributions to a 401(k) tax-deductible?::Yes, contributions to a Traditional 401(k) reduce your taxable income, up to the IRS limit ($23,000 for under 50s, $30,500 if 50 or older in 2024).
+
+What is a Health Savings Account (HSA) and how does it save taxes?::An HSA lets you contribute pre-tax dollars, use them tax-free for medical expenses, and grow savings tax-deferred. It’s triple tax-advantaged. 
+
+Can I deduct student loan interest?::Yes, you may deduct up to $2,500 in student loan interest per year if your income is below IRS thresholds (phaseouts apply).
+
+Are charitable contributions deductible?::Yes, if you itemize your deductions, you can deduct contributions to qualified charities. Be sure to keep documentation.
+
+What are tax credits I can claim as a parent?::You may be eligible for the Child Tax Credit (up to $2,000 per qualifying child) and the Child and Dependent Care Credit if you paid for childcare to work or look for work.
+
+Is mortgage interest tax-deductible?::Yes, mortgage interest on loans up to $750,000 is deductible if you itemize.
+
+What is the Saver’s Credit?::The Saver’s Credit provides a tax credit of up to $1,000 ($2,000 for joint filers) for low- to moderate-income taxpayers who contribute to retirement accounts.
+
+Can self-employed individuals deduct home office expenses?::Yes, if you use part of your home exclusively and regularly for business, you may deduct a portion of home expenses like rent, utilities, and internet.
+
+What is the benefit of a Traditional IRA?::Contributions to a Traditional IRA may be tax-deductible depending on income and whether you or your spouse are covered by a retirement plan at work.
+
+Are medical expenses deductible?::Yes, you can deduct unreimbursed medical expenses that exceed 7.5% of your adjusted gross income (AGI), if you itemize.
+
+How can I reduce capital gains taxes?::Holding investments for over a year qualifies you for long-term capital gains tax rates (0%, 15%, or 20%). Tax-loss harvesting can also offset gains.
+
+Are there tax benefits for education expenses?::Yes, the American Opportunity Tax Credit (AOTC) and Lifetime Learning Credit (LLC) provide credits for qualified education expenses.
+ 

@@ -1,0 +1,14 @@
+.similar-account-list-div {
+    border: 1px solid #000000;
+    border-radius: 8px;       
+    max-width: 100%;          
+    overflow-x: hidden;       
+    overflow-y: auto;         
+    max-height: 200px;        
+    padding: 16px;           
+    box-sizing: border-box; 
+}
+
+:host::ng-deep  hrb-layout {
+    margin: 20px; // Adjust the value as needed
+}

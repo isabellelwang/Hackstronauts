@@ -1,0 +1,169 @@
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.csproj.AssemblyReference.cache
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.AssemblyInfoInputs.cache
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.AssemblyInfo.cs
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.csproj.CoreCompileInputs.cache
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\appsettings.json
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.exe
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.deps.json
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.runtimeconfig.json
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.pdb
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\AdaptiveCards.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Azure.Services.AppAuthentication.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Builder.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Builder.Integration.AspNet.Core.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Configuration.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Connector.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Connector.Streaming.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Schema.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Streaming.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Clients.ActiveDirectory.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Rest.ClientRuntime.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets\msbuild.HRB.OpenIt.Intellisave.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets\msbuild.build.HRB.OpenIt.Intellisave.props
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.HRB.OpenIt.Intellisave.props
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.HRB.OpenIt.Intellisave.props
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\scopedcss\bundle\HRB.OpenIt.Intellisave.styles.css
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.Open.D2DF386E.Up2Date
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\refint\HRB.OpenIt.Intellisave.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.pdb
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.genruntimeconfig.cache
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\ref\HRB.OpenIt.Intellisave.dll
+C:\Users\A2623770\source\repos\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Data\faq.txt
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\appsettings.json
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.exe
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Data\faq.txt
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.deps.json
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.runtimeconfig.json
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.pdb
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\AdaptiveCards.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Azure.Services.AppAuthentication.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Builder.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Builder.Integration.AspNet.Core.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Configuration.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Connector.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Connector.Streaming.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Schema.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Streaming.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Clients.ActiveDirectory.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Rest.ClientRuntime.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.csproj.AssemblyReference.cache
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.AssemblyInfoInputs.cache
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.AssemblyInfo.cs
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.csproj.CoreCompileInputs.cache
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets\msbuild.HRB.OpenIt.Intellisave.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets\msbuild.build.HRB.OpenIt.Intellisave.props
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.HRB.OpenIt.Intellisave.props
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.HRB.OpenIt.Intellisave.props
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\scopedcss\bundle\HRB.OpenIt.Intellisave.styles.css
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.Open.D2DF386E.Up2Date
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\refint\HRB.OpenIt.Intellisave.dll
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.pdb
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.genruntimeconfig.cache
+C:\Users\A2623770\OneDrive - H&R BLOCK LTD\Desktop\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\ref\HRB.OpenIt.Intellisave.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\appsettings.json
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.exe
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Data\faq.txt
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.deps.json
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.runtimeconfig.json
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\HRB.OpenIt.Intellisave.pdb
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\AdaptiveCards.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Azure.Services.AppAuthentication.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Builder.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Builder.Integration.AspNet.Core.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Configuration.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Connector.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Connector.Streaming.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Schema.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Bot.Streaming.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Clients.ActiveDirectory.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Microsoft.Rest.ClientRuntime.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.csproj.AssemblyReference.cache
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.AssemblyInfoInputs.cache
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.AssemblyInfo.cs
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.csproj.CoreCompileInputs.cache
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.sourcelink.json
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets\msbuild.HRB.OpenIt.Intellisave.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets\msbuild.build.HRB.OpenIt.Intellisave.props
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.HRB.OpenIt.Intellisave.props
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.HRB.OpenIt.Intellisave.props
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\scopedcss\bundle\HRB.OpenIt.Intellisave.styles.css
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.Open.D2DF386E.Up2Date
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\refint\HRB.OpenIt.Intellisave.dll
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.pdb
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\HRB.OpenIt.Intellisave.genruntimeconfig.cache
+C:\Users\A2696638\source\hackathon\Hackstronauts\eds-service-microapp\Intellisave\HRB.OpenIt.Intellisave\obj\Debug\net8.0\ref\HRB.OpenIt.Intellisave.dll
